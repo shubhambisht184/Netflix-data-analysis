@@ -117,6 +117,4 @@ Shubham Bisht
 🏫 Inderprastha Engineering College
 📍 India
 
-📧 Email: shubhambisht184184@gmail.com
 
-🔗 LinkedIn: https://www.linkedin.com/in/shubham-bisht-7b4b4533
